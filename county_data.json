@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T18:05:17.827734Z",
+  "lastUpdated": "2026-11-29T18:15:19.074865Z",
   "counties": [
     {
       "name": "Dinwiddie",
@@ -21,8 +21,8 @@
     },
     {
       "name": "Greensville",
-      "temp": 61,
-      "rh": 41,
+      "temp": 62,
+      "rh": 39,
       "dewPoint": 37,
       "wind": 7,
       "gust": 9,
@@ -34,7 +34,7 @@
       "rh": 42,
       "dewPoint": 42,
       "wind": 10,
-      "gust": 13,
+      "gust": 17,
       "dangerClass": 2
     },
     {
@@ -52,7 +52,7 @@
       "rh": 42,
       "dewPoint": 42,
       "wind": 10,
-      "gust": 13,
+      "gust": 17,
       "dangerClass": 2
     }
   ],
