@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-11-29T12:06:22.833703Z",
+  "lastUpdated": "2026-11-29T12:17:50.089480Z",
   "counties": [
     {
       "name": "Dinwiddie",
-      "temp": null,
-      "rh": null,
-      "dewPoint": null,
+      "temp": 55,
+      "rh": 93,
+      "dewPoint": 53,
       "wind": 0,
       "gust": 33,
       "dangerClass": 2
@@ -13,7 +13,7 @@
     {
       "name": "Brunswick",
       "temp": 38,
-      "rh": 91,
+      "rh": 93,
       "dewPoint": 36,
       "wind": 0,
       "gust": 0,
@@ -39,9 +39,9 @@
     },
     {
       "name": "Prince George",
-      "temp": null,
-      "rh": null,
-      "dewPoint": null,
+      "temp": 55,
+      "rh": 93,
+      "dewPoint": 53,
       "wind": 0,
       "gust": 33,
       "dangerClass": 2
