@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T06:33:03.907063Z",
+  "lastUpdated": "2026-11-30T12:07:15.135514Z",
   "counties": [
     {
       "name": "Dinwiddie",
@@ -12,20 +12,20 @@
     },
     {
       "name": "Brunswick",
-      "temp": 52,
-      "rh": 97,
-      "dewPoint": 51,
-      "wind": 0,
-      "gust": 0,
-      "dangerClass": 1
+      "temp": 57,
+      "rh": 94,
+      "dewPoint": 56,
+      "wind": 10,
+      "gust": 18,
+      "dangerClass": 2
     },
     {
       "name": "Greensville",
-      "temp": 52,
-      "rh": 96,
-      "dewPoint": 51,
-      "wind": 3,
-      "gust": 4,
+      "temp": 59,
+      "rh": 91,
+      "dewPoint": 56,
+      "wind": 10,
+      "gust": 13,
       "dangerClass": 1
     },
     {
@@ -33,15 +33,15 @@
       "temp": 52,
       "rh": 100,
       "dewPoint": 52,
-      "wind": 0,
-      "gust": 0,
+      "wind": 3,
+      "gust": 4,
       "dangerClass": 1
     },
     {
       "name": "Prince George",
-      "temp": 55,
-      "rh": 93,
-      "dewPoint": 53,
+      "temp": null,
+      "rh": null,
+      "dewPoint": null,
       "wind": 0,
       "gust": 33,
       "dangerClass": 2
@@ -51,8 +51,8 @@
       "temp": 52,
       "rh": 100,
       "dewPoint": 52,
-      "wind": 0,
-      "gust": 0,
+      "wind": 3,
+      "gust": 4,
       "dangerClass": 1
     }
   ],
