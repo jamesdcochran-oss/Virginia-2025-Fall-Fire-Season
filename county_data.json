@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T00:14:05.648314Z",
+  "lastUpdated": "2026-11-30T00:37:36.859581Z",
   "counties": [
     {
       "name": "Dinwiddie",
@@ -15,8 +15,8 @@
       "temp": 57,
       "rh": 55,
       "dewPoint": 41,
-      "wind": 7,
-      "gust": 9,
+      "wind": 6,
+      "gust": 8,
       "dangerClass": 1
     },
     {
