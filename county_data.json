@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T06:11:03.218598Z",
+  "lastUpdated": "2026-12-01T06:13:06.013415Z",
   "counties": [
     {
       "name": "Dinwiddie",
@@ -7,8 +7,8 @@
       "rh": 93,
       "dewPoint": 53,
       "wind": 0,
-      "gust": 0,
-      "dangerClass": 1
+      "gust": 33,
+      "dangerClass": 2
     },
     {
       "name": "Brunswick",
@@ -43,8 +43,8 @@
       "rh": 93,
       "dewPoint": 53,
       "wind": 0,
-      "gust": 0,
-      "dangerClass": 1
+      "gust": 33,
+      "dangerClass": 2
     },
     {
       "name": "Nottoway",
@@ -56,5 +56,8 @@
       "dangerClass": 1
     }
   ],
-  "alerts": []
+  "alerts": [
+    "Dinwiddie: High gusts (33 mph)",
+    "Prince George: High gusts (33 mph)"
+  ]
 }
