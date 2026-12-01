@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T18:07:36.485653Z",
+  "lastUpdated": "2026-12-01T18:22:46.763679Z",
   "counties": [
     {
       "name": "Dinwiddie",
@@ -22,19 +22,19 @@
     {
       "name": "Greensville",
       "temp": 50,
-      "rh": 51,
+      "rh": 50,
       "dewPoint": 32,
-      "wind": 9,
-      "gust": 12,
+      "wind": 6,
+      "gust": 8,
       "dangerClass": 1
     },
     {
       "name": "Amelia",
-      "temp": 51,
-      "rh": 55,
-      "dewPoint": 35,
-      "wind": 5,
-      "gust": 6,
+      "temp": 53,
+      "rh": 52,
+      "dewPoint": 36,
+      "wind": 3,
+      "gust": 4,
       "dangerClass": 1
     },
     {
@@ -43,20 +43,18 @@
       "rh": 93,
       "dewPoint": 53,
       "wind": 0,
-      "gust": 33,
-      "dangerClass": 2
+      "gust": 0,
+      "dangerClass": 1
     },
     {
       "name": "Nottoway",
-      "temp": 51,
-      "rh": 55,
-      "dewPoint": 35,
-      "wind": 5,
-      "gust": 6,
+      "temp": 53,
+      "rh": 52,
+      "dewPoint": 36,
+      "wind": 3,
+      "gust": 4,
       "dangerClass": 1
     }
   ],
-  "alerts": [
-    "Prince George: High gusts (33 mph)"
-  ]
+  "alerts": []
 }
