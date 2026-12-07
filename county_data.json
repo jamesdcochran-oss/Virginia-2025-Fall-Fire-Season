@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T00:13:18.625608Z",
+  "lastUpdated": "2026-12-07T00:35:43.069768Z",
   "counties": [
     {
       "name": "Dinwiddie",
@@ -13,7 +13,7 @@
     {
       "name": "Brunswick",
       "temp": 65,
-      "rh": 89,
+      "rh": 86,
       "dewPoint": 61,
       "wind": 0,
       "gust": 0,
@@ -21,9 +21,9 @@
     },
     {
       "name": "Greensville",
-      "temp": 65,
+      "temp": 64,
       "rh": 83,
-      "dewPoint": 60,
+      "dewPoint": 59,
       "wind": 7,
       "gust": 9,
       "dangerClass": 1
@@ -33,8 +33,8 @@
       "temp": 62,
       "rh": 91,
       "dewPoint": 59,
-      "wind": 3,
-      "gust": 4,
+      "wind": 0,
+      "gust": 0,
       "dangerClass": 1
     },
     {
@@ -51,8 +51,8 @@
       "temp": 62,
       "rh": 91,
       "dewPoint": 59,
-      "wind": 3,
-      "gust": 4,
+      "wind": 0,
+      "gust": 0,
       "dangerClass": 1
     }
   ],
