@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T12:06:48.978733Z",
+  "lastUpdated": "2026-12-07T12:20:20.178653Z",
   "counties": [
     {
       "name": "Dinwiddie",
@@ -12,21 +12,21 @@
     },
     {
       "name": "Brunswick",
-      "temp": 71,
-      "rh": 87,
+      "temp": 72,
+      "rh": 86,
       "dewPoint": 67,
-      "wind": 16,
+      "wind": 11,
       "gust": 24,
       "dangerClass": 3
     },
     {
       "name": "Greensville",
       "temp": 71,
-      "rh": 86,
+      "rh": 85,
       "dewPoint": 66,
-      "wind": 8,
-      "gust": 10,
-      "dangerClass": 2
+      "wind": 14,
+      "gust": 21,
+      "dangerClass": 3
     },
     {
       "name": "Amelia",
@@ -57,6 +57,7 @@
     }
   ],
   "alerts": [
-    "Brunswick: High gusts (24 mph)"
+    "Brunswick: High gusts (24 mph)",
+    "Greensville: High gusts (21 mph)"
   ]
 }
