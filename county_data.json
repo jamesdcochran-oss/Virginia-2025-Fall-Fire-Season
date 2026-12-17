@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T06:07:13.620469Z",
+  "lastUpdated": "2026-12-17T06:08:38.951583Z",
   "counties": [
     {
       "name": "Dinwiddie",
@@ -31,7 +31,7 @@
     {
       "name": "Amelia",
       "temp": 29,
-      "rh": 90,
+      "rh": 88,
       "dewPoint": 26,
       "wind": 0,
       "gust": 0,
