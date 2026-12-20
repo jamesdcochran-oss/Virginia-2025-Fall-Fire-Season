@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T00:10:40.524998Z",
+  "lastUpdated": "2026-12-20T00:31:24.863584Z",
   "counties": [
     {
       "name": "Dinwiddie",
@@ -12,11 +12,11 @@
     },
     {
       "name": "Brunswick",
-      "temp": 31,
-      "rh": 77,
-      "dewPoint": 25,
-      "wind": 0,
-      "gust": 0,
+      "temp": null,
+      "rh": null,
+      "dewPoint": null,
+      "wind": null,
+      "gust": null,
       "dangerClass": 1
     },
     {
