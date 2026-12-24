@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T18:14:42.071121Z",
+  "lastUpdated": "2026-12-24T00:11:28.055423Z",
   "counties": [
     {
       "name": "Dinwiddie",
@@ -12,30 +12,30 @@
     },
     {
       "name": "Brunswick",
-      "temp": 66,
-      "rh": 75,
-      "dewPoint": 58,
+      "temp": 64,
+      "rh": 98,
+      "dewPoint": 64,
+      "wind": 8,
+      "gust": 10,
+      "dangerClass": 1
+    },
+    {
+      "name": "Greensville",
+      "temp": 63,
+      "rh": 96,
+      "dewPoint": 62,
       "wind": 11,
       "gust": 15,
       "dangerClass": 2
     },
     {
-      "name": "Greensville",
-      "temp": 68,
-      "rh": 68,
-      "dewPoint": 57,
-      "wind": 14,
-      "gust": 22,
-      "dangerClass": 3
-    },
-    {
       "name": "Amelia",
-      "temp": 57,
-      "rh": 83,
-      "dewPoint": 52,
-      "wind": 3,
-      "gust": 4,
-      "dangerClass": 1
+      "temp": 65,
+      "rh": 99,
+      "dewPoint": 65,
+      "wind": 11,
+      "gust": 15,
+      "dangerClass": 2
     },
     {
       "name": "Prince George",
@@ -48,15 +48,13 @@
     },
     {
       "name": "Nottoway",
-      "temp": 57,
-      "rh": 83,
-      "dewPoint": 52,
-      "wind": 3,
-      "gust": 4,
-      "dangerClass": 1
+      "temp": 65,
+      "rh": 99,
+      "dewPoint": 65,
+      "wind": 11,
+      "gust": 15,
+      "dangerClass": 2
     }
   ],
-  "alerts": [
-    "Greensville: High gusts (22 mph)"
-  ]
+  "alerts": []
 }
