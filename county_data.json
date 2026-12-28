@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T06:12:48.334887Z",
+  "lastUpdated": "2026-12-28T06:29:17.137422Z",
   "counties": [
     {
       "name": "Dinwiddie",
@@ -13,28 +13,28 @@
     {
       "name": "Brunswick",
       "temp": 41,
-      "rh": 99,
-      "dewPoint": 40,
-      "wind": 13,
-      "gust": 17,
-      "dangerClass": 2
-    },
-    {
-      "name": "Greensville",
-      "temp": 46,
       "rh": 98,
-      "dewPoint": 45,
-      "wind": 10,
+      "dewPoint": 40,
+      "wind": 14,
       "gust": 18,
       "dangerClass": 2
     },
     {
+      "name": "Greensville",
+      "temp": 44,
+      "rh": 97,
+      "dewPoint": 43,
+      "wind": 11,
+      "gust": 15,
+      "dangerClass": 2
+    },
+    {
       "name": "Amelia",
-      "temp": 39,
+      "temp": 40,
       "rh": 100,
-      "dewPoint": 39,
+      "dewPoint": 40,
       "wind": 0,
-      "gust": 24,
+      "gust": 29,
       "dangerClass": 2
     },
     {
@@ -48,16 +48,16 @@
     },
     {
       "name": "Nottoway",
-      "temp": 39,
+      "temp": 40,
       "rh": 100,
-      "dewPoint": 39,
+      "dewPoint": 40,
       "wind": 0,
-      "gust": 24,
+      "gust": 29,
       "dangerClass": 2
     }
   ],
   "alerts": [
-    "Amelia: High gusts (24 mph)",
-    "Nottoway: High gusts (24 mph)"
+    "Amelia: High gusts (29 mph)",
+    "Nottoway: High gusts (29 mph)"
   ]
 }
