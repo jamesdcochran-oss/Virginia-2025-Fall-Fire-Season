@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T06:07:52.606554Z",
+  "lastUpdated": "2026-12-31T06:09:01.908627Z",
   "counties": [
     {
       "name": "Dinwiddie",
@@ -32,7 +32,7 @@
       "name": "Amelia",
       "temp": 31,
       "rh": 92,
-      "dewPoint": 29,
+      "dewPoint": 28,
       "wind": 0,
       "gust": 0,
       "dangerClass": 1
@@ -50,7 +50,7 @@
       "name": "Nottoway",
       "temp": 31,
       "rh": 92,
-      "dewPoint": 29,
+      "dewPoint": 28,
       "wind": 0,
       "gust": 0,
       "dangerClass": 1
