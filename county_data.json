@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T06:21:06.487987Z",
+  "lastUpdated": "2026-12-31T12:06:05.294637Z",
   "counties": [
     {
       "name": "Dinwiddie",
@@ -12,27 +12,27 @@
     },
     {
       "name": "Brunswick",
-      "temp": 31,
-      "rh": 80,
-      "dewPoint": 26,
+      "temp": 27,
+      "rh": 85,
+      "dewPoint": 23,
       "wind": 0,
       "gust": 0,
       "dangerClass": 1
     },
     {
       "name": "Greensville",
-      "temp": 29,
-      "rh": 97,
-      "dewPoint": 28,
+      "temp": 23,
+      "rh": 96,
+      "dewPoint": 22,
       "wind": 0,
       "gust": 0,
       "dangerClass": 1
     },
     {
       "name": "Amelia",
-      "temp": 31,
-      "rh": 92,
-      "dewPoint": 29,
+      "temp": 25,
+      "rh": 97,
+      "dewPoint": 24,
       "wind": 0,
       "gust": 0,
       "dangerClass": 1
@@ -48,9 +48,9 @@
     },
     {
       "name": "Nottoway",
-      "temp": 31,
-      "rh": 92,
-      "dewPoint": 29,
+      "temp": 25,
+      "rh": 97,
+      "dewPoint": 24,
       "wind": 0,
       "gust": 0,
       "dangerClass": 1
